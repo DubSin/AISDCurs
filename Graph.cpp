@@ -2,7 +2,10 @@
 #include "DSU.h"
 #include "Stack.h"
 #include "Queue.h"
-#include "stdafx.h"
+#include <cstring>
+#include <iostream>
+#include <fstream>
+#include <string>
 
 using namespace std;
 

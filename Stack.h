@@ -1,7 +1,6 @@
 #ifndef STACK_H
 #define STACK_H
 
-#include "stdafx.h"
 #include "LinkedList.h"
 
 template<typename T>

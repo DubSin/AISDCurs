@@ -1,7 +1,7 @@
 #ifndef EDGE_H
 #define EDGE_H
 
-#include "stdafx.h"
+#include <cstring>
 
 struct Edge {
     int u, v, weight;

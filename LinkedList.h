@@ -1,7 +1,8 @@
 #ifndef LINKEDLIST_H
 #define LINKEDLIST_H
 
-#include "stdafx.h"
+#include <stdexcept>
+#include <iostream>
 
 template<typename T>
 class LinkedList {
@@ -268,6 +269,5 @@ public:
         std::cout << std::endl;
     }
 };
-
 
 #endif

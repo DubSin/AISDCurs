@@ -1,5 +1,6 @@
-#include "stdafx.h"
 #include "Graph.h"
+#include <iostream>
+#include <string>
 
 using namespace std;
 
